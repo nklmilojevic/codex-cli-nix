@@ -7,7 +7,7 @@
 }:
 
 let
-  version = "0.175.0";
+  version = "0.176.0";
 
   targetTriple = {
     "aarch64-darwin" = "aarch64-apple-darwin";
@@ -18,10 +18,10 @@ let
     or (throw "Unsupported platform: ${stdenv.hostPlatform.system}");
 
   hashes = {
-    "aarch64-apple-darwin" = "058901i275nqmjmmn81bwx9pds122vlgib4cpfkymihkln5dhidr";
-    "x86_64-apple-darwin" = "0b4kcwp8cjn6dfkh7q424kdrrgs83598xsbwz29j55dchnh8a259";
-    "x86_64-unknown-linux-musl" = "1092cx433gsninp57v4in743h2x39vfwd3w205q33j16kjvl3vmr";
-    "aarch64-unknown-linux-musl" = "161ck54is1z4imh9m3ra0y2wvqrk6haj9ga94nmv17gyyr5i1bkf";
+    "aarch64-apple-darwin" = "0man8nrcagyqrxkdv0cqyw32grmwprwq377451ybblzdckdfn611";
+    "x86_64-apple-darwin" = "1c1yay1k85y0raiy145xl7ypxj2hybcbzsy20yrrgq5p2qp16yih";
+    "x86_64-unknown-linux-musl" = "07iwz0mzn9ia06vnz0c3kd3c099hb02kxwmc04nq13a39rrhbwz8";
+    "aarch64-unknown-linux-musl" = "01rqkd7hsh0n84ryfvhxl4d8k4zq2wrmfi4gbsfqasd9zfh6x4w2";
   };
 in
 
